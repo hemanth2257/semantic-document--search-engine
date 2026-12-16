@@ -1,0 +1,9 @@
+id,title,category,date,description
+W01,Python for Data Analysis,Programming,2027-01-12,"Learn Python basics, pandas, data cleaning, and practical analysis of datasets."
+W02,Building Websites with HTML and CSS,Web Development,2027-01-18,"Create responsive web pages using HTML structure, CSS styling, layouts, and mobile-friendly design."
+W03,Introduction to Machine Learning,Artificial Intelligence,2027-02-02,"Understand supervised learning, classification, regression, model training, and prediction from data."
+W04,Effective Public Speaking,Communication,2027-02-10,"Practice confident presentations, clear speech, audience engagement, and overcoming stage fear."
+W05,Cybersecurity Essentials,Security,2027-02-16,"Explore online safety, password protection, phishing awareness, secure networks, and basic threat prevention."
+W06,SQL and Database Design,Data Management,2027-02-22,"Learn relational databases, SQL queries, tables, joins, and organizing structured information."
+W07,Cloud Computing Fundamentals,Cloud,2027-03-05,"Discover cloud services, virtual machines, storage, deployment, and scalable infrastructure."
+W08,Creative UI and UX Design,Design,2027-03-12,"Design easy-to-use digital products through wireframes, user research, prototypes, and usability testing."

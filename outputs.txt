@@ -1,0 +1,25 @@
+SEMANTIC DOCUMENT SEARCH ENGINE
+Indexed fictional workshops: 8
+
+Query: How can I become better at giving talks to an audience?
+Top result: Effective Public Speaking (1.000)
+Display result: YES
+
+Query: I want to create a mobile-friendly website.
+Top result: Building Websites with HTML and CSS (0.986)
+Display result: YES
+
+Query: Teach me how computers learn patterns and make predictions.
+Top result: Introduction to Machine Learning (0.990)
+Display result: YES
+
+Query: What are some delicious dinner recipes?
+Top result: Python for Data Analysis (0.000)
+Display result: NO
+
+Interactive search: enter a query, or type 'exit'.
+Search> Goodbye!
+
+COSINE CALCULATION
+cos((1,0),(1,1)) = 0.7071
+cos((1,0),(0,1)) = 0.0000

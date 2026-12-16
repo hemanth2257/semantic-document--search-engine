@@ -1,0 +1,5 @@
+query,expected_top_result,actual_top_result,top_cosine_score,should_display,test_result
+How can I become better at giving talks to an audience?,Effective Public Speaking,Effective Public Speaking,1.000,YES,PASS
+I want to create a mobile-friendly website.,Building Websites with HTML and CSS,Building Websites with HTML and CSS,0.986,YES,PASS
+Teach me how computers learn patterns and make predictions.,Introduction to Machine Learning,Introduction to Machine Learning,0.990,YES,PASS
+What are some delicious dinner recipes?,UNRELATED,UNRELATED,0.000,NO,PASS
